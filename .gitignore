@@ -1,0 +1,7 @@
+*.dpapi
+*.backup
+*signing-key*
+*.pem
+*.key
+.env
+release/
